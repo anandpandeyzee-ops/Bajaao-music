@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bajaao (बजाओ) — Music, Reimagined</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #000000;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 20px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Subtle yellow ambient glow */
+    .glow {
+      position: fixed;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(circle, rgba(255, 212, 0, 0.16) 0%, rgba(0, 0, 0, 0) 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 400px;
+      background: rgba(20, 20, 20, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 28px;
+      padding: 36px 24px 28px;
+      text-align: center;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: #FFD400;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-icon svg {
+      width: 20px;
+      height: 20px;
+      fill: #000000;
+    }
+
+    .brand-name {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: #FFD400;
+    }
+
+    .tagline {
+      font-size: 15px;
+      color: #a1a1aa;
+      line-height: 1.5;
+      margin-bottom: 24px;
+    }
+
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+      text-align: left;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 12px 14px;
+      border-radius: 14px;
+      font-size: 13.5px;
+      color: #e4e4e7;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #FFD400;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 15px 20px;
+      background: #FFD400;
+      color: #000000;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 999px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 13.5px;
+      color: #a1a1aa;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      color: #FFD400;
+    }
+
+    .meta {
+      margin-top: 24px;
+      font-size: 12px;
+      color: #52525b;
+    }
+  </style>
+</head>
+<body>
+  <div class="glow"></div>
+
+  <main class="card">
+    <div class="brand">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </div>
+      <span class="brand-name">बजाओ</span>
+    </div>
+
+    <p class="tagline">Swipe through tracks like Reels. Built for fast, effortless music discovery on Android.</p>
+
+    <div class="features">
+      <div class="feature-item">
+        <span class="dot"></span>
+        <span>Reels-style vertical song switching</span>
+      </div>
+      <div class="feature-item">
+        <span class="dot"></span>
+        <span>Minimal pitch-black player interface</span>
+      </div>
+      <div class="feature-item">
+        <span class="dot"></span>
+        <span>Lightweight direct Android APK</span>
+      </div>
+    </div>
+
+    <!-- Replace href with your direct APK download URL -->
+    <a class="btn-primary" href="https://github.com/anandpandeyzee-ops/Bajaao-music/releases/latest">
+      Download APK
+    </a>
+
+    <!-- Replace href with your release notes URL -->
+    <a class="btn-secondary" href="https://github.com/anandpandeyzee-ops/Bajaao-music/releases">
+      View Release Notes →
+    </a>
+
+    <div class="meta">Android • Latest Release</div>
+  </main>
+</body>
+</html>
